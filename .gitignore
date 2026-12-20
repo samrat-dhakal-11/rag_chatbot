@@ -1,0 +1,5 @@
+.env
+.rag-chatbot/
+__pycache__/
+*.py[cod]
+.pytest_cache/
